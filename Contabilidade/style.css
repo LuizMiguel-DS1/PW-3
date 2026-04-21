@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #121212;
+    color: #eaeaea;
+    padding: 20px;
+}
+
+
+/* TÍTULO */
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+
+/* LAYOUT */
+
+.container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+
+/* CARDS */
+
+.box {
+    width: 45%;
+    padding: 25px;
+    border-radius: 15px;
+    background: #1e1e1e;
+    /* SOMBRINHA */
+    box-shadow: 0 0 15px #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* TÍTULOS */
+
+h2 {
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+h3 {
+    margin: 15px 0;
+    color: #4da6ff;
+}
+
+
+/* INPUTS */
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #2a2a2a;
+    color: white;
+    font-size: 14px;
+}
+
+
+/* BOTÃO */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #4da6ff;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e90ff;
+    transform: scale(1.02);
+}
+
+
+/* LISTA */
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    background: #2a2a2a;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+li:hover {
+    background: #333;
+}
+
+
+/* BOTÃO REMOVER */
+
+li button {
+    width: auto;
+    padding: 5px 10px;
+    background: #ff4d4d;
+}
+
+li button:hover {
+    background: #cc0000;
+}
+
+
+/* RESPONSIVO */
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .box {
+        width: 100%;
+    }
+}

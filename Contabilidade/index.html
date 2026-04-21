@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Gastos</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>💰 Controle de Gastos</h1>
+
+    <div class="container">
+
+        <!-- INSERÇÃO -->
+        <div class="box">
+            <h2>Inserção de Dados</h2>
+
+            <form id="formGasto">
+                <input type="text" id="descricao" placeholder="Descrição">
+                <input type="number" id="valor" placeholder="Valor (R$)">
+
+                <select id="categoria">
+                    <option value="">Categoria</option>
+                    <option value="Alimentação">Alimentação</option>
+                    <option value="Transporte">Transporte</option>
+                    <option value="Lazer">Lazer</option>
+                </select>
+
+                <button type="submit">Adicionar Gasto</button>
+            </form>
+        </div>
+
+        <!-- CHECAGEM -->
+        <div class="box">
+            <h2>Checagem dos Gastos</h2>
+
+            <h3>Total: R$ <text id="total">0</text></h3>
+
+            <select id="filtro">
+                <option value="Todos">Todos</option>
+                <option value="Alimentação">Alimentação</option>
+                <option value="Transporte">Transporte</option>
+                <option value="Lazer">Lazer</option>
+            </select>
+
+            <ul id="listaGastos"></ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
