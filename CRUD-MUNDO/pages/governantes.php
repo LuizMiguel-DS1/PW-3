@@ -1,6 +1,9 @@
 <?php
 
 include "../config/conexao.php";
+include "../config/auth.php";
+
+exigirLogin("login.php", "trocar_senha.php");
 
 $result=$conn->query("SELECT * FROM governantes");
 
@@ -32,6 +35,14 @@ $result=$conn->query("SELECT * FROM governantes");
 <a href="cidades.php">Cidades</a>
 <a href="continentes.php">Continentes</a>
 <a href="governantes.php">Governantes</a>
+
+<div class="nav-user">
+
+<span>👤 <?= htmlspecialchars($_SESSION['usuario_nome']) ?></span>
+
+<a href="../actions/logout.php" class="logout-link">Sair</a>
+
+</div>
 
 
 </nav>

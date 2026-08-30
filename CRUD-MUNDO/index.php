@@ -1,3 +1,10 @@
+<?php
+
+include "config/auth.php";
+
+exigirLogin("pages/login.php", "pages/trocar_senha.php");
+
+?>
 <!DOCTYPE html>
 
 <html>
@@ -31,6 +38,15 @@
 <a href="pages/continentes.php">Continentes</a>
 
 <a href="pages/governantes.php">Governantes</a>
+
+
+<div class="nav-user">
+
+<span>👤 <?= htmlspecialchars($_SESSION['usuario_nome']) ?></span>
+
+<a href="actions/logout.php" class="logout-link">Sair</a>
+
+</div>
 
 
 </nav>

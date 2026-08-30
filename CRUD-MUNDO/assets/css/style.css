@@ -31,6 +31,11 @@ position:fixed;
 
 color:white;
 
+display:flex;
+flex-direction:column;
+
+overflow-y:auto;
+
 }
 
 
@@ -256,5 +261,204 @@ padding:20px;
 
 }
 
+
+}
+
+
+
+/* ================= NAV: usuário logado ================= */
+
+.nav-user{
+
+margin-top:auto;
+
+padding-top:20px;
+
+border-top:1px solid #ffffff22;
+
+display:flex;
+flex-direction:column;
+gap:12px;
+
+font-size:14px;
+
+}
+
+
+.logout-link{
+
+background:#dc2626 !important;
+
+text-align:center;
+
+}
+
+
+.logout-link:hover{
+
+background:#b91c1c !important;
+
+}
+
+
+
+/* ================= LOGIN / TROCA DE SENHA ================= */
+
+body.login-body{
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+min-height:100vh;
+
+background:linear-gradient(135deg,#111827,#1e3a8a);
+
+padding:20px;
+
+}
+
+
+.login-card{
+
+background:white;
+
+padding:45px 40px;
+
+border-radius:20px;
+
+box-shadow:0 20px 45px #0004;
+
+width:100%;
+
+max-width:380px;
+
+text-align:center;
+
+}
+
+
+.login-card h1{
+
+margin-bottom:8px;
+
+color:#111827;
+
+}
+
+
+.login-subtitle{
+
+color:#6b7280;
+
+margin-bottom:25px;
+
+font-size:14px;
+
+line-height:1.5;
+
+}
+
+
+.login-form{
+
+display:flex;
+flex-direction:column;
+gap:16px;
+
+text-align:left;
+
+}
+
+
+.login-form label{
+
+font-weight:bold;
+
+display:flex;
+flex-direction:column;
+gap:7px;
+
+font-size:14px;
+
+color:#374151;
+
+}
+
+
+.login-form input{
+
+padding:13px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+}
+
+
+.login-form button{
+
+background:#2563eb;
+
+color:white;
+
+border:0;
+
+padding:14px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+margin-top:6px;
+
+transition:.3s;
+
+}
+
+
+.login-form button:hover{
+
+background:#1d4ed8;
+
+}
+
+
+.login-hint{
+
+margin-top:22px;
+
+font-size:12px;
+
+color:#9ca3af;
+
+}
+
+
+.alert{
+
+padding:12px 14px;
+
+border-radius:10px;
+
+margin-bottom:18px;
+
+font-size:14px;
+
+text-align:left;
+
+}
+
+
+.alert-erro{
+
+background:#fee2e2;
+
+color:#b91c1c;
+
+border:1px solid #fecaca;
 
 }
